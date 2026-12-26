@@ -15,6 +15,10 @@ The two jobs follow different standards. When reviewing someone else's text, the
 
 ## Install in Claude Code
 
+## How it works
+
+![Workflow diagram: the agent picks writing or reviewing, drafts from real facts, runs the checker until the draft is clean, or reviews someone else's text and reports the signs it found](ai-slop-cleanup-workflow.png)
+
 ### Easiest: let Claude Code do it
 
 Start Claude Code and paste this request:
